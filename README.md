@@ -1,4 +1,4 @@
-# Furuta Pendulum — Digital State-Space Control
+# Furuta Pendulum — Digital State-Space Control 
 
 Real-time modeling, simulation, and stabilization of an experimental **Rotary Inverted (Furuta) Pendulum** implemented on an **Arduino Mega** for the *Applied Digital Control* course at the Hellenic Mediterranean University (HMU).
 
